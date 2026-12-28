@@ -79,6 +79,24 @@ h1 em{font-style:normal;color:var(--gold)}
 .gh:hover b::after{transform:scaleX(1);transform-origin:left}
 .gh i{font-style:normal;color:var(--gold);font-size:12px}
 
+/* ---------- projects ---------- */
+.projects{margin:64px 0 0}
+.proj{margin:28px 0 0;padding:11px 11px 20px;border-radius:22px;
+  background:var(--surface);border:1px solid var(--gold-faint)}
+.shot{display:block;border-radius:13px;overflow:hidden;
+  border:1px solid rgba(227,179,101,.14);background:#0b0b0f}
+.shot img{width:100%;height:auto;display:block}
+.code{display:block;margin:10px 0 0;border-radius:13px;overflow:hidden;
+  border:1px solid rgba(227,179,101,.14)}
+.code img{width:100%;height:auto;display:block}
+.proj h3{margin:18px 3px 0;font-family:var(--display);font-weight:700;font-size:19px;line-height:1.6}
+.proj p{margin:7px 3px 0;font-size:13.5px;line-height:1.95;color:var(--dim)}
+.links{display:flex;flex-wrap:wrap;gap:16px;margin:15px 3px 0}
+.links a{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--gold);
+  padding-bottom:3px;border-bottom:1px solid var(--gold-dim);transition:border-color .4s var(--ease)}
+.links a:hover{border-color:var(--gold)}
+.links i{font-style:normal;font-size:11px;opacity:.75}
+
 /* ---------- motion ---------- */
 .motion .rv{opacity:0;transform:translateY(20px);
   transition:opacity .9s var(--ease) var(--d,0ms),transform .9s var(--ease) var(--d,0ms)}
@@ -112,6 +130,36 @@ h1 em{font-style:normal;color:var(--gold)}
       <p class="rv" style="--d:80ms">بعمل مواقع وأبلكيشنات أندرويد وبوتات تليجرام — من الفكرة للكود لحد ما تبقى حاجة شغالة.</p>
       <p class="rv" style="--d:160ms">بحب الحاجات البسيطة اللي بتشتغل من غير تعقيد.</p>
     </div>
+  </section>
+
+  <section class="projects">
+    <div class="head"><h2>المشاريع</h2><i></i></div>
+
+    <article class="proj rv">
+      <a class="shot" href="https://bio131-quiz.pages.dev" target="_blank" rel="noopener">
+        <img src="p-bio131.webp" width="780" height="2470" alt="BIO 131 Quiz" loading="lazy">
+      </a>
+      <h3>BIO 131 Quiz</h3>
+      <p>موقع أسئلة لمادة BIO 131 من محاضرات الدكتور، وبعد كل إجابة بيبان السطر اللي جت منه.</p>
+      <div class="links">
+        <a href="https://bio131-quiz.pages.dev" target="_blank" rel="noopener">المشروع <i>↗</i></a>
+      </div>
+    </article>
+
+    <article class="proj rv" style="--d:90ms">
+      <a class="shot" href="https://mohamedshokr1.github.io/ward/" target="_blank" rel="noopener">
+        <img src="p-ward.webp" width="780" height="1890" alt="وِرد — صفحة المصحف والتفسير" loading="lazy">
+      </a>
+      <div class="code">
+        <img src="p-ward-code.webp" width="780" height="523" alt="جزء من كود وِرد" loading="lazy">
+      </div>
+      <h3>وِرد</h3>
+      <p>تطبيق أندرويد للختمة: صفحة المصحف بالرسم العثماني، تفسير ميسّر، صوت لكل آية، وورد يومي بالدقايق.</p>
+      <div class="links">
+        <a href="https://mohamedshokr1.github.io/ward/" target="_blank" rel="noopener">المشروع <i>↗</i></a>
+        <a href="https://github.com/mohamedshokr1/ward" target="_blank" rel="noopener">الكود <i>↗</i></a>
+      </div>
+    </article>
   </section>
 
   <section class="contact">
