@@ -14,10 +14,10 @@
   --bg:#08080b;
   --surface:#040406;
   --gold:#e3b365;
-  --gold-dim:rgba(227,179,101,.30);
+  --gold-dim:rgba(227,179,101,.32);
   --gold-faint:rgba(227,179,101,.20);
   --ink:#f3ece0;
-  --dim:rgba(243,236,224,.62);
+  --dim:rgba(243,236,224,.64);
   --faint:rgba(243,236,224,.34);
   --display:'Alexandria','Readex Pro',system-ui,sans-serif;
   --body:'Readex Pro',system-ui,sans-serif;
@@ -28,78 +28,49 @@ html{-webkit-text-size-adjust:100%;background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-weight:300;
   font-size:15px;line-height:2;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
-  background:radial-gradient(90% 40% at 50% -6%,rgba(227,179,101,.055),transparent 58%)}
+  background:radial-gradient(80% 34% at 50% 0%,rgba(227,179,101,.07),transparent 62%)}
 a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
 img{display:block;max-width:100%}
 ::selection{background:var(--gold);color:#08080b}
-.wrap{position:relative;z-index:1;max-width:540px;margin:0 auto;padding-left:22px;padding-right:22px}
+.wrap{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:0 22px}
 p{margin:0;text-wrap:pretty}
 
-.prog{position:fixed;top:0;right:0;left:0;height:2px;background:var(--gold);
-  transform:scaleX(0);transform-origin:right;z-index:9;pointer-events:none;opacity:.85}
-
-/* ---------- hero ---------- */
-.hero{padding-top:46px;padding-bottom:0}
-.kicker{margin:0 0 18px;font-size:12.5px;font-weight:400;color:var(--gold);
-  letter-spacing:.06em;display:flex;align-items:center;gap:9px}
-.kicker::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--gold);flex:none}
-h1{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(52px,15.5vw,78px);
-  line-height:1.14;letter-spacing:-.01em;word-spacing:.06em}
+/* ---------- header ---------- */
+.hero{padding-top:64px;text-align:center}
+.mark{width:52px;height:52px;margin:0 auto;border:1px solid var(--gold-dim);border-radius:14px;
+  display:flex;align-items:center;justify-content:center;padding-right:1px;
+  color:var(--gold);font-family:var(--display);font-weight:800;font-size:17px;line-height:1;
+  letter-spacing:-.05em;background:rgba(227,179,101,.04)}
+h1{margin:26px 0 0;font-family:var(--display);font-weight:800;font-size:clamp(46px,13.8vw,68px);
+  line-height:1.16;letter-spacing:-.01em;word-spacing:.06em}
 h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.14em;margin-bottom:-.14em}
 h1 .w > span{display:inline-block;will-change:transform}
 h1 em{font-style:normal;color:var(--gold)}
-.bio{margin:20px 0 0;font-size:15px;color:var(--dim);line-height:2.05;max-width:33ch}
-.bio + .bio{margin-top:6px}
-.bio b{font-weight:400;color:var(--ink)}
+.lead{margin:16px auto 0;font-size:14.5px;color:var(--dim);line-height:2;max-width:27ch}
 
-/* ---------- section heading ---------- */
-.head{margin:52px 0 0}
-.head h2{margin:0;font-family:var(--display);font-weight:700;font-size:27px;
-  line-height:1.4;letter-spacing:-.01em;color:var(--ink)}
-.head i{display:block;height:1px;background:var(--gold-dim);margin-top:14px;
-  transform:scaleX(0);transform-origin:right}
-.head.in i{transform:scaleX(1);transition:transform 1.1s var(--ease) .08s}
-
-/* ---------- project card ---------- */
-.card{margin:26px 0 0;background:var(--surface);border:1px solid var(--gold-faint);
-  border-radius:20px;padding:10px 10px 4px;
-  box-shadow:0 34px 60px -44px rgba(0,0,0,.95)}
-.shot{display:block;border-radius:14px;overflow:hidden;clip-path:inset(0 round 14px);background:#000;
-  border:1px solid rgba(227,179,101,.10)}
-.shot img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:top center;
-  will-change:transform}
-.shot img.c{object-position:center}
-.meta{padding:16px 8px 14px}
-h3{margin:0;font-family:var(--display);font-weight:700;font-size:20px;line-height:1.5;letter-spacing:-.005em}
-.desc{margin:4px 0 0;font-size:14px;color:var(--dim);line-height:1.95;max-width:32ch}
-.go{display:inline-flex;align-items:center;gap:7px;margin:12px 0 0;font-size:13.5px;
-  font-weight:400;color:var(--gold);padding-bottom:2px;position:relative}
-.go::after{content:'';position:absolute;right:0;left:0;bottom:0;height:1px;background:currentColor;
-  transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease);opacity:.7}
-.go:hover::after,.go:focus-visible::after{transform:scaleX(1)}
-.go i{font-style:normal;font-size:12px;transition:transform .5s var(--ease)}
-.go:hover i{transform:translate(2px,-2px)}
-
-/* text-only project card */
-.card.plain{padding:22px 18px 22px}
-.card.plain h3{font-size:19px}
-.card.plain .desc{margin-top:6px}
-.card.plain .go{margin-top:14px}
+/* ---------- section ---------- */
+.head{margin:64px 0 0;text-align:center}
+.head h2{margin:0;font-family:var(--display);font-weight:700;font-size:22px;line-height:1.5;
+  letter-spacing:-.005em;color:var(--ink)}
+.head i{display:block;width:44px;height:1px;background:var(--gold-dim);margin:16px auto 0;
+  transform:scaleX(0);transform-origin:center}
+.head.in i{transform:scaleX(1);transition:transform 1s var(--ease) .06s}
+.about{margin:22px auto 0;max-width:30ch;text-align:center}
+.about p{font-size:14.5px;color:var(--dim);line-height:2.05}
+.about p + p{margin-top:10px}
+.about b{font-weight:400;color:var(--ink)}
 
 /* ---------- contact ---------- */
-.contact{margin:56px 0 0;padding-bottom:52px}
-.contact .head{margin-top:0}
-.contact h2{font-size:26px}
-.line{margin:14px 0 0;font-size:14.5px;color:var(--dim);line-height:1.95;max-width:31ch}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;margin:24px 0 0;
+.contact{margin:64px 0 0;padding-bottom:64px;text-align:center}
+.line{margin:22px auto 0;font-size:14.5px;color:var(--dim);max-width:26ch;line-height:2}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;margin:26px 0 0;
   background:var(--gold);color:#08080b;font-family:var(--display);font-weight:700;font-size:16px;
-  padding:16px 34px;border-radius:999px;min-height:56px;
+  padding:16px 36px;border-radius:999px;min-height:56px;
   transition:transform .45s var(--ease),box-shadow .45s var(--ease);
-  box-shadow:0 20px 44px -28px rgba(227,179,101,.65)}
+  box-shadow:0 22px 44px -28px rgba(227,179,101,.6)}
 .btn i{font-style:normal;font-size:13px;opacity:.6;transition:transform .45s var(--ease)}
 .btn:hover i{transform:translate(2px,-2px)}
-.gh{display:flex;align-items:center;gap:8px;margin:22px 0 0;font-size:13.5px;color:var(--dim);
-  width:max-content;max-width:100%}
+.gh{display:inline-flex;align-items:center;gap:8px;margin:22px auto 0;font-size:13px;color:var(--dim)}
 .gh b{font-weight:400;position:relative;padding-bottom:2px;direction:ltr;unicode-bidi:embed}
 .gh b::after{content:'';position:absolute;right:0;left:0;bottom:0;height:1px;background:var(--gold);
   transform:scaleX(0);transform-origin:right;transition:transform .55s var(--ease)}
@@ -107,105 +78,45 @@ h3{margin:0;font-family:var(--display);font-weight:700;font-size:20px;line-heigh
 .gh i{font-style:normal;color:var(--gold);font-size:12px}
 
 /* ---------- motion ---------- */
-.motion .rv{opacity:0;transform:translateY(22px);
+.motion .rv{opacity:0;transform:translateY(20px);
   transition:opacity .9s var(--ease) var(--d,0ms),transform .9s var(--ease) var(--d,0ms)}
 .motion .rv.in{opacity:1;transform:none}
+.motion .mark{opacity:0;transform:scale(.9)}
+.motion .hero.in .mark{opacity:1;transform:none;transition:opacity .9s var(--ease),transform 1s var(--ease)}
 .motion h1 .w > span{transform:translateY(118%)}
 .motion .hero.in h1 .w > span{transform:translateY(0);transition:transform 1.1s var(--ease) var(--d,0ms)}
-.motion .card{opacity:0;transform:translateY(26px)}
-.motion .card.in{opacity:1;transform:none;
-  transition:opacity .95s var(--ease),transform .95s var(--ease)}
 
 @media (prefers-reduced-motion: reduce){
-  .rv,.card,h1 .w > span{opacity:1!important;transform:none!important}
+  .rv,.mark,h1 .w > span{opacity:1!important;transform:none!important}
   .head i{transform:none!important}
-  .shot img{transform:none!important}
-  .prog{display:none}
   *{transition-duration:.01ms!important;animation-duration:.01ms!important}
 }
 </style>
 </head>
 <body>
-<div class="prog" aria-hidden="true"></div>
 
 <header class="hero wrap" id="hero">
-  <p class="kicker rv" style="--d:100ms">مصر · ٢٠٢٦</p>
-  <h1><span class="w"><span style="--d:60ms">محمد</span></span> <span class="w"><span style="--d:190ms"><em>شكر</em></span></span></h1>
-  <p class="bio rv" style="--d:400ms">طالب في مصر، والبرمجة حاجة على الجنب بعملها بحب.</p>
-  <p class="bio rv" style="--d:500ms">بعمل <b>مواقع</b> و<b>أبلكيشنات أندرويد</b> و<b>بوتات تليجرام</b> — من الفكرة للكود لحد ما تبقى حاجة شغالة.</p>
+  <div class="mark" aria-label="محمد شكر">MS</div>
+  <h1><span class="w"><span style="--d:80ms">محمد</span></span> <span class="w"><span style="--d:200ms"><em>شكر</em></span></span></h1>
+  <p class="lead rv" style="--d:400ms">طالب في مصر، بعمل مواقع وأبلكيشنات وبوتات بنفسي.</p>
 </header>
 
 <main class="wrap">
 
-  <div class="head"><h2>مشاريعي</h2><i></i></div>
-
-  <article class="card">
-    <a class="shot" href="https://bio131-quiz.pages.dev"><img src="bio131.jpg" alt="موقع كويز BIO131" width="600" height="1299" loading="eager"></a>
-    <div class="meta">
-      <h3 class="rv" style="--d:60ms">كويز BIO131</h3>
-      <p class="desc rv" style="--d:120ms">بنك أسئلة المادة على النت، وكل غلطة بتوريك السلايد اللي جوابها منه.</p>
-      <a class="go rv" style="--d:180ms" href="https://bio131-quiz.pages.dev">افتح الموقع <i>↗</i></a>
+  <section class="about-sec">
+    <div class="head"><h2>عني</h2><i></i></div>
+    <div class="about">
+      <p class="rv">البرمجة عندي حاجة على الجنب بعملها بحب، والدراسة أولوية.</p>
+      <p class="rv" style="--d:80ms">بعمل <b>مواقع</b> و<b>أبلكيشنات أندرويد</b> و<b>بوتات تليجرام</b> — من الفكرة للكود لحد ما تبقى حاجة شغالة.</p>
+      <p class="rv" style="--d:160ms">بحب الحاجات البسيطة اللي بتشتغل من غير تعقيد.</p>
     </div>
-  </article>
-
-  <article class="card">
-    <a class="shot" href="https://mohamedshokr1.github.io/ward/"><img src="ward.jpg" alt="وِرد" width="600" height="1299" loading="lazy"></a>
-    <div class="meta">
-      <h3 class="rv" style="--d:60ms">وِرد</h3>
-      <p class="desc rv" style="--d:120ms">ختمة القرآن على قدّ وقتك: تختار دقايقك في اليوم وهو يقسّمها عليك.</p>
-      <a class="go rv" style="--d:180ms" href="https://mohamedshokr1.github.io/ward/">افتح وِرد <i>↗</i></a>
-    </div>
-  </article>
-
-  <article class="card">
-    <a class="shot" href="https://mohamedshokr1.github.io/ersemha/"><img class="c" src="ersemha.jpg" alt="ارسمها" width="600" height="1299" loading="lazy"></a>
-    <div class="meta">
-      <h3 class="rv" style="--d:60ms">ارسمها</h3>
-      <p class="desc rv" style="--d:120ms">ترسم على الشاشة بإيدك، والتطبيق يخمّن اللي بترسمه وهو بيترسم.</p>
-      <a class="go rv" style="--d:180ms" href="https://mohamedshokr1.github.io/ersemha/">العب <i>↗</i></a>
-    </div>
-  </article>
-
-  <article class="card">
-    <a class="shot" href="https://mohamedshokr1.github.io/ayah-ala-qadk/"><img src="ayah.jpg" alt="آية على قدّك" width="600" height="1299" loading="lazy"></a>
-    <div class="meta">
-      <h3 class="rv" style="--d:60ms">آية على قدّك</h3>
-      <p class="desc rv" style="--d:120ms">تكتب اللي جواك بكلامك، يطلعلك آية بتقول نفس الحاجة.</p>
-      <a class="go rv" style="--d:180ms" href="https://mohamedshokr1.github.io/ayah-ala-qadk/">افتح الموقع <i>↗</i></a>
-    </div>
-  </article>
-
-  <article class="card">
-    <a class="shot" href="https://mohamedshokr1.github.io/kalima/"><img src="kalima.jpg" alt="كلمة" width="600" height="1299" loading="lazy"></a>
-    <div class="meta">
-      <h3 class="rv" style="--d:60ms">كلمة</h3>
-      <p class="desc rv" style="--d:120ms">كلمة عربية جديدة كل يوم، ست محاولات تعرفها فيها.</p>
-      <a class="go rv" style="--d:180ms" href="https://mohamedshokr1.github.io/kalima/">العب <i>↗</i></a>
-    </div>
-  </article>
-
-  <article class="card plain">
-    <h3 class="rv">كاسيت</h3>
-    <p class="desc rv" style="--d:60ms">مشغّل صوت وفيديو للفون على محرك VLC — كل الصيغ، وسرعات، ومؤقّت نوم.</p>
-    <a class="go rv" style="--d:120ms" href="https://github.com/mohamed-shokr2007/mashghali/releases/latest">نزّل التطبيق <i>↗</i></a>
-  </article>
-
-  <article class="card plain">
-    <h3 class="rv">أصل الفيديو</h3>
-    <p class="desc rv" style="--d:60ms">تبعتله مقطع من فيديو، يرجّعلك اسم الدرس والدقيقة.</p>
-    <a class="go rv" style="--d:120ms" href="https://t.me/aslvideobot">افتح البوت <i>↗</i></a>
-  </article>
-
-  <article class="card plain">
-    <h3 class="rv">محرّك الريلز</h3>
-    <p class="desc rv" style="--d:60ms">تختار السورة والآيات والقارئ، يطلعلك ريل بآيات متزامنة مع الصوت.</p>
-    <a class="go rv" style="--d:120ms" href="https://t.me/wazekker_reels_bot">افتح البوت <i>↗</i></a>
-  </article>
+  </section>
 
   <section class="contact">
     <div class="head"><h2>تواصل</h2><i></i></div>
-    <p class="line rv">لو عندك سؤال عن أي مشروع، أو عايز حاجة زيها، اكتبلي.</p>
+    <p class="line rv">لو عندك سؤال، أو عايز حاجة زيها، اكتبلي.</p>
     <a class="btn rv" style="--d:80ms" href="mailto:mo.shokr2007@gmail.com?subject=%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%D9%83&amp;body=">كلمني <i>↗</i></a>
+    <br>
     <a class="gh rv" style="--d:160ms" href="https://github.com/mohamed-shokr2007"><span>جيتهاب</span> <b>github.com/mohamed-shokr2007</b> <i>↗</i></a>
   </section>
 
@@ -213,14 +124,9 @@ h3{margin:0;font-family:var(--display);font-weight:700;font-size:20px;line-heigh
 
 <script>
 (function(){
-  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (reduce) return;
-  var STATIC = !!window.__STATIC;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   document.documentElement.classList.add('motion');
-
-  var hero = document.getElementById('hero');
-  var prog = document.querySelector('.prog');
-  var targets = document.querySelectorAll('.rv, .head, .hero, .card');
+  var targets = document.querySelectorAll('.rv, .head, .hero');
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function(entries){
       entries.forEach(function(e){
@@ -232,52 +138,12 @@ h3{margin:0;font-family:var(--display);font-weight:700;font-size:20px;line-heigh
     targets.forEach(function(el){ el.classList.add('in'); });
   }
   setTimeout(function(){
-    document.querySelectorAll('.rv:not(.in), .head:not(.in), .hero:not(.in), .card:not(.in)')
+    document.querySelectorAll('.rv:not(.in), .head:not(.in), .hero:not(.in)')
       .forEach(function(el){ el.classList.add('in'); });
-  }, 2500);
-
-  var imgs = [].slice.call(document.querySelectorAll('.shot img'));
-  var items = [];
-  function measure(){
-    var vh = window.innerHeight;
-    items = imgs.map(function(el){
-      var r = el.getBoundingClientRect();
-      return {el:el, top:r.top + window.scrollY, h:r.height};
-    });
-    items.vh = vh;
-  }
-  measure();
-  window.addEventListener('resize', measure, {passive:true});
-  window.addEventListener('load', measure);
-  setTimeout(measure, 900);
-
-  var cur = window.scrollY, tgt = cur, raf = null;
-  function frame(){
-    tgt = window.scrollY;
-    if (STATIC) { cur = tgt; } else { cur += (tgt - cur) * 0.12; }
-    if (Math.abs(tgt - cur) < 0.4) cur = tgt;
-    var vh = items.vh || window.innerHeight;
-    for (var i = 0; i < items.length; i++){
-      var it = items[i];
-      var center = it.top + it.h/2 - cur;
-      var p = (center - vh/2) / vh;
-      if (p > 1.3) p = 1.3; if (p < -1.3) p = -1.3;
-      it.el.style.transform = 'translate3d(0,' + (p * 18).toFixed(1) + 'px,0) scale(' + (1.06 - Math.min(.06, Math.abs(p)*.02)).toFixed(4) + ')';
-    }
-    if (hero) hero.style.setProperty('--hp', (cur * 0.12).toFixed(1) + 'px');
-    if (prog) { var max = document.documentElement.scrollHeight - vh;
-      prog.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, cur/max).toFixed(4) : 0) + ')'; }
-    if (!STATIC) raf = requestAnimationFrame(frame);
-  }
-  window.__apply = frame;
-  raf = requestAnimationFrame(frame);
-  document.addEventListener('visibilitychange', function(){
-    if (document.hidden) { cancelAnimationFrame(raf); raf = null; }
-    else if (!raf) { raf = requestAnimationFrame(frame); }
-  });
+  }, 2000);
 
   if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    document.querySelectorAll('.go, .btn, .gh').forEach(function(el){
+    document.querySelectorAll('.btn, .gh').forEach(function(el){
       var rect = null;
       el.addEventListener('pointerenter', function(){ rect = el.getBoundingClientRect(); });
       el.addEventListener('pointermove', function(ev){
